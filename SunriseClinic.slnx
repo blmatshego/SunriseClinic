@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="Python/Python.pyproj" Type="888888a0-9f3d-457c-b088-3a5042f75d52" Id="8435bb29-3aa4-4f2d-81d4-46b12b53af70">
+    <Build Project="false" />
+  </Project>
+  <Project Path="SunriseClinic/SunriseClinic.pyproj" Type="888888a0-9f3d-457c-b088-3a5042f75d52" Id="634a5c59-6267-4357-8b59-bee2dfff68eb">
+    <Build Project="false" />
+  </Project>
+</Solution>
